@@ -68,7 +68,6 @@ header.site nav a:hover { color: var(--ink); }
 .more { display: block; margin: 16px auto 0; }
 .count { font-size: .88rem; color: var(--muted); margin: 10px 0 0; }
 
-.download-list { margin: 8px 0 0; }
 
 @media (max-width: 760px) {
   header.site nav { gap: 4px 12px; }
