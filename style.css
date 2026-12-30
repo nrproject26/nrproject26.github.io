@@ -1,0 +1,51 @@
+:root {
+  --ink: #1d1d24;
+  --muted: #6b6b78;
+  --line: #e4e4ea;
+  --soft: #f6f6f9;
+  --accent: #5b3fd6;
+  --ok: #17803d;
+  --no: #c0362c;
+  --ask: #a86400;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 24px 96px; }
+header.site { border-bottom: 1px solid var(--line); }
+header.site div { max-width: 860px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+header.site a { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: .02em; }
+h1 { font-size: 2rem; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 1.25rem; margin: 48px 0 12px; padding-top: 8px; }
+h3 { font-size: 1.05rem; margin: 24px 0 8px; }
+p, li { margin: 0 0 8px; }
+.lead { color: var(--muted); margin-bottom: 32px; }
+a { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 12px 0 8px; font-size: .95rem; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--soft); font-weight: 600; }
+.info th { width: 30%; background: none; color: var(--muted); font-weight: 500; }
+.ok { color: var(--ok); font-weight: 700; white-space: nowrap; }
+.no { color: var(--no); font-weight: 700; white-space: nowrap; }
+.ask { color: var(--ask); font-weight: 700; white-space: nowrap; }
+.note { background: var(--soft); border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+.small { font-size: .88rem; color: var(--muted); }
+ol, ul { padding-left: 1.3em; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 24px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 20px; text-decoration: none; color: var(--ink); }
+.card:hover { border-color: var(--accent); }
+.card strong { display: block; font-size: 1.1rem; }
+.card span { color: var(--muted); font-size: .92rem; }
+footer { border-top: 1px solid var(--line); margin-top: 64px; padding-top: 16px; }
+@media (max-width: 600px) {
+  main { padding: 32px 18px 72px; }
+  h1 { font-size: 1.6rem; }
+  th, td { padding: 8px; }
+}
