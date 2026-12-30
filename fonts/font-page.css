@@ -1,0 +1,81 @@
+/* 글꼴 소개 페이지 공통 모양. 글꼴마다 index.html에서 @font-face와 --face만 바꿔 씁니다. */
+main.wide { max-width: 1080px; }
+[hidden] { display: none !important; }
+main.wide > section:first-child h2 { margin-top: 0; }
+
+header.site div { gap: 16px; }
+header.site > div > a { white-space: nowrap; }
+header.site nav { display: flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+header.site nav a { font-weight: 500; color: var(--muted); font-size: .92rem; }
+header.site nav a:hover { color: var(--ink); }
+
+/* 첫 화면 */
+.hero { background: var(--soft); border-bottom: 1px solid var(--line); }
+.hero > div { max-width: 1080px; margin: 0 auto; padding: 56px 24px 48px; }
+.hero .eyebrow { color: var(--accent); font-weight: 700; font-size: .9rem; letter-spacing: .04em; margin: 0 0 12px; }
+.hero .name { font-family: var(--face); font-weight: 700; font-size: clamp(3.4rem, 11vw, 7.5rem); line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+.hero .latin { font-family: var(--face); font-weight: 100; font-size: clamp(1.4rem, 3.5vw, 2.2rem); margin: 4px 0 20px; color: var(--muted); }
+.hero .intro { max-width: 640px; margin: 0 0 20px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+.tags li { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: .86rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; border: 1px solid var(--accent); }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.primary:hover { filter: brightness(1.1); }
+.btn.ghost { background: #fff; color: var(--accent); }
+.btn small { font-weight: 500; opacity: .85; }
+
+/* 미리보기 */
+.tool { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; position: sticky; top: 0; z-index: 5; }
+.tool input[type=text] { flex: 1 1 260px; font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+.tool input[type=text]:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.tool label { display: flex; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); white-space: nowrap; }
+.tool input[type=range] { width: 140px; accent-color: var(--accent); }
+.tool output { min-width: 3.2em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.chip { font: inherit; font-size: .86rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--muted); cursor: pointer; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.specimen { margin-top: 16px; border-radius: 12px; border: 1px solid var(--line); overflow: hidden; }
+.specimen.dark { background: #16161c; border-color: #16161c; color: #f2f2f6; }
+.row { padding: 18px 22px 22px; border-bottom: 1px solid var(--line); }
+.specimen.dark .row { border-color: #2c2c36; }
+.row:last-child { border-bottom: 0; }
+.row .label { font-size: .8rem; color: var(--muted); margin: 0 0 6px; }
+.specimen.dark .row .label { color: #9a9aa8; }
+.row .text { font-family: var(--face); line-height: 1.3; overflow-wrap: anywhere; word-break: keep-all; outline: none; }
+
+/* 본문 미리보기 */
+.para { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 16px; }
+.para article { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; font-family: var(--face); }
+.para h3 { font-weight: 700; font-size: 1.6rem; line-height: 1.35; margin: 0 0 12px; }
+.para p { margin: 0; }
+.para .size { font-family: "Pretendard", "Malgun Gothic", sans-serif; font-size: .8rem; color: var(--muted); margin: 0 0 10px; }
+
+/* 글자 목록 */
+.glyph-area { display: grid; grid-template-columns: 260px 1fr; gap: 20px; margin-top: 16px; align-items: start; }
+.glyph-view { position: sticky; top: 16px; border: 1px solid var(--line); border-radius: 12px; padding: 16px; text-align: center; }
+.glyph-view .big { font-family: var(--face); font-size: 150px; line-height: 1.25; height: 190px; }
+.glyph-view .code { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .9rem; margin: 6px 0 12px; }
+.glyph-view .weights { display: flex; justify-content: space-around; font-family: var(--face); font-size: 40px; line-height: 1.3; border-top: 1px solid var(--line); padding-top: 10px; }
+.glyph-view .weights span { display: flex; flex-direction: column; align-items: center; }
+.glyph-view .weights small { font-family: "Pretendard", "Malgun Gothic", sans-serif; font-size: .72rem; color: var(--muted); }
+.glyph-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.glyph-grid button { font-family: var(--face); font-weight: inherit; font-size: 30px; line-height: 1; aspect-ratio: 1; border: 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; padding: 0; }
+.glyph-grid button:hover { background: var(--soft); }
+.glyph-grid button[aria-pressed=true] { background: var(--accent); color: #fff; }
+.more { display: block; margin: 16px auto 0; }
+.count { font-size: .88rem; color: var(--muted); margin: 10px 0 0; }
+
+.download-list { margin: 8px 0 0; }
+
+@media (max-width: 760px) {
+  header.site nav { gap: 4px 12px; }
+  header.site nav a { font-size: .82rem; }
+  .hero > div { padding: 40px 18px 36px; }
+  .tool { position: static; }
+  .glyph-area { grid-template-columns: 1fr; }
+  .glyph-view { position: static; }
+  .glyph-view .big { font-size: 110px; height: 140px; }
+}

@@ -3,15 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NR마디 (NR Madi) 사용 조건 · NR Project</title>
-<meta name="description" content="무료 글꼴 NR마디의 사용 범위와 조건, 금지 사항을 안내합니다.">
+<title>NR마디 (NR Madi) · 무료 한글 글꼴 · NR Project</title>
+<meta name="description" content="NR Project의 무료 한글 글꼴 NR마디. 현대 한글 11,172자, Thin·Regular·Bold. 미리보기와 내려받기, 사용 조건을 안내합니다.">
+<link rel="preload" href="webfonts/RNMadi-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/fonts/font-page.css">
+<style>
+@font-face { font-family: "NR Madi"; font-weight: 100; font-display: swap; src: url("webfonts/RNMadi-Thin.woff2") format("woff2"), url("webfonts/RNMadi-Thin.woff") format("woff"); }
+@font-face { font-family: "NR Madi"; font-weight: 400; font-display: swap; src: url("webfonts/RNMadi-Regular.woff2") format("woff2"), url("webfonts/RNMadi-Regular.woff") format("woff"); }
+@font-face { font-family: "NR Madi"; font-weight: 700; font-display: swap; src: url("webfonts/RNMadi-Bold.woff2") format("woff2"), url("webfonts/RNMadi-Bold.woff") format("woff"); }
+:root { --face: "NR Madi", "Malgun Gothic", sans-serif; }
+</style>
 </head>
 <body>
-<header class="site"><div><a href="/">NR Project</a><a href="#english" class="small">English</a></div></header>
-<main>
-  <h1>NR마디 사용 조건</h1>
-  <p class="lead">무료 글꼴 NR마디(NR Madi) 사용 허락 조건 · 시행일 2026년 12월 30일</p>
+<header class="site"><div>
+  <a href="/">NR Project</a>
+  <nav><a href="#preview">미리보기</a><a href="#glyphs">글자</a><a href="#info">정보</a><a href="#license">사용 조건</a><a href="#english">English</a></nav>
+</div></header>
+
+<section class="hero"><div>
+  <p class="eyebrow">무료 한글 글꼴 · NR Project</p>
+  <h1 class="name">NR마디</h1>
+  <p class="latin">NR Madi</p>
+  <p class="intro">NR Project가 만든 무료 한글 글꼴입니다. 현대 한글 11,172자를 모두 담았고, Thin·Regular·Bold 세 가지 굵기로 쓸 수 있습니다.</p>
+  <ul class="tags">
+    <li>무료</li><li>상업적 사용 가능</li><li>임베딩 가능</li><li>한글 11,172자</li><li>굵기 3종</li><li>OTF · WOFF2 · WOFF</li>
+  </ul>
+  <div class="actions">
+    <a class="btn primary" href="NRMadi-1.000.zip" download>글꼴 내려받기 <small>ZIP · 1.7MB</small></a>
+    <a class="btn ghost" href="#license">사용 조건 보기</a>
+  </div>
+</div></section>
+
+<main class="wide">
+  <section>
+  <h2 id="preview">미리보기</h2>
+  <div class="tool">
+    <input type="text" id="preview-text" placeholder="마디마디 또박또박 쓰는 한글" aria-label="미리 볼 글">
+    <label>크기 <input type="range" id="preview-size" min="12" max="200" value="64"> <output id="preview-size-out">64px</output></label>
+    <button type="button" class="chip" id="preview-theme" aria-pressed="false">어두운 바탕</button>
+  </div>
+  <div class="chips" aria-label="예시 문장">
+    <button type="button" class="chip" data-sample="다람쥐 헌 쳇바퀴에 타고파" aria-pressed="false">한글 문장</button>
+    <button type="button" class="chip" data-sample="The quick brown fox jumps over the lazy dog." aria-pressed="false">영문</button>
+    <button type="button" class="chip" data-sample="0123456789 ₩1,250 €80 (25%) ℃" aria-pressed="false">숫자·기호</button>
+    <button type="button" class="chip" data-sample="ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ" aria-pressed="false">낱자</button>
+    <button type="button" class="chip" data-sample="뷁 꿿 쌻 홟 퀭 똠방각하" aria-pressed="false">어려운 글자</button>
+  </div>
+  <div class="specimen" id="specimen">
+    <div class="row"><p class="label">Thin · 100</p><div class="text" style="font-weight:100"></div></div>
+    <div class="row"><p class="label">Regular · 400</p><div class="text" style="font-weight:400"></div></div>
+    <div class="row"><p class="label">Bold · 700</p><div class="text" style="font-weight:700"></div></div>
+  </div>
+  </section>
+
+  <h2>본문으로 쓸 때</h2>
+  <div class="para">
+    <article>
+      <p class="size">제목 Bold 26px · 본문 Regular 16px</p>
+      <h3>골목 끝 작은 책방</h3>
+      <p style="font-size:16px;line-height:1.8">오래된 골목 끝에는 작은 책방이 하나 있습니다. 문을 열면 종이 냄새가 먼저 반기고, 창가 자리에는 늘 햇볕이 머뭅니다. 주인은 손님이 고른 책마다 짧은 쪽지를 끼워 줍니다. 쪽지에는 그 책을 처음 읽었던 날의 날씨가 적혀 있습니다.</p>
+    </article>
+    <article>
+      <p class="size">제목 Bold 26px · 본문 Thin 18px</p>
+      <h3>계절이 지나는 자리</h3>
+      <p style="font-size:18px;line-height:1.8;font-weight:100">봄에는 꽃잎이, 여름에는 빗소리가, 가을에는 낙엽이, 겨울에는 첫눈이 같은 자리를 지나갑니다. 우리는 그 자리에 서서 한 해를 세고, 다음 계절을 기다립니다.</p>
+    </article>
+  </div>
+
+  <h2 id="glyphs">수록 글자</h2>
+  <div class="chips" aria-label="글자 묶음">
+    <button type="button" class="chip" data-set="hangul" aria-pressed="true">한글 11,172</button>
+    <button type="button" class="chip" data-set="latin" aria-pressed="false">영문·숫자 133</button>
+    <button type="button" class="chip" data-set="symbols" aria-pressed="false">기호 119</button>
+    <button type="button" class="chip" data-set="jamo" aria-pressed="false">한글 낱자 51</button>
+    <span style="flex:1"></span>
+    <button type="button" class="chip" data-glyph-weight="100" aria-pressed="false">Thin</button>
+    <button type="button" class="chip" data-glyph-weight="400" aria-pressed="true">Regular</button>
+    <button type="button" class="chip" data-glyph-weight="700" aria-pressed="false">Bold</button>
+  </div>
+  <div class="glyph-area">
+    <div class="glyph-view" aria-live="polite">
+      <div class="big" id="glyph-big"></div>
+      <p class="code" id="glyph-code"></p>
+      <div class="weights" id="glyph-weights">
+        <span><b style="font-weight:100"></b><small>Thin</small></span>
+        <span><b style="font-weight:400"></b><small>Regular</small></span>
+        <span><b style="font-weight:700"></b><small>Bold</small></span>
+      </div>
+    </div>
+    <div>
+      <div class="glyph-grid" id="glyph-grid"></div>
+      <p class="count" id="glyph-count"></p>
+      <button type="button" class="btn ghost more" id="glyph-more">더 보기</button>
+    </div>
+  </div>
+  <script type="application/json" id="glyph-sets">{"hangul": [44032, 55203], "latin": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzªºÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿŒœŠšŸŽž", "symbols": "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~¡£¥§©«®°±¶·»¿×÷–—‘’“”•…′″※₩€℃™←↑→↓↔≠≤≥①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮■□▲△▶▼▽◀◆◇○◎●★☆♡♥♪、。〈〉《》「」『』【】〔〕㎏㎡", "jamo": "ㄱㄲㄳㄴㄵㄶㄷㄸㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅃㅄㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ"}</script>
+
+  <h2 id="info">글꼴 정보</h2>
+  <table class="info">
+    <tbody>
+      <tr><th>이름</th><td>NR마디 (NR Madi)</td></tr>
+      <tr><th>만든 이</th><td>NR Project</td></tr>
+      <tr><th>버전</th><td>1.000</td></tr>
+      <tr><th>굵기</th><td>Thin 100, Regular 400, Bold 700</td></tr>
+      <tr><th>파일 형식</th><td>OTF (설치용), WOFF2·WOFF (웹용)</td></tr>
+      <tr><th>수록 글자</th><td>11,475자 (현대 한글 11,172자, 영문·숫자 133자, 기호 119자, 한글 낱자 51자)</td></tr>
+      <tr><th>가격</th><td>무료</td></tr>
+      <tr><th>내려받기</th><td><a href="NRMadi-1.000.zip" download>NRMadi-1.000.zip</a> (1.7MB)
+        <ul class="download-list small">
+          <li>OTF 폴더: 컴퓨터에 설치해서 쓰는 파일</li>
+          <li>WEB 폴더: 웹사이트에 넣어 쓰는 WOFF2·WOFF 파일</li>
+        </ul></td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="license">사용 조건</h2>
+  <p class="lead" style="margin-bottom:16px">무료 글꼴 NR마디(NR Madi) 사용 허락 조건 · 시행일 2026년 12월 30일</p>
 
   <div class="note">
     <strong>한눈에 보기</strong><br>
@@ -19,7 +127,7 @@
     글꼴로 만든 결과물은 쓰는 분의 것입니다. 다만 <strong>글꼴 파일 자체</strong>를 팔거나, 다른 곳에 올려 나눠 주거나, 고쳐서 새 글꼴로 만들 수는 없습니다.
   </div>
 
-  <h2>사용 범위</h2>
+  <h3>사용 범위</h3>
   <table>
     <thead><tr><th>용도</th><th>예시</th><th>사용</th></tr></thead>
     <tbody>
@@ -37,20 +145,7 @@
   </table>
   <p class="small">표에 없는 용도는 아래 문의처로 물어봐 주세요.</p>
 
-  <h2>글꼴 정보</h2>
-  <table class="info">
-    <tbody>
-      <tr><th>이름</th><td>NR마디 (NR Madi)</td></tr>
-      <tr><th>만든 이</th><td>NR Project</td></tr>
-      <tr><th>버전</th><td>1.000</td></tr>
-      <tr><th>굵기</th><td>Thin, Regular, Bold</td></tr>
-      <tr><th>파일 형식</th><td>OTF, TTF</td></tr>
-      <tr><th>수록 글자</th><td>11,476자 (현대 한글 11,172자, 영문·숫자·기호·한글 낱자 304자)</td></tr>
-      <tr><th>가격</th><td>무료</td></tr>
-    </tbody>
-  </table>
-
-  <h2>1. 사용 허락</h2>
+  <h3>1. 사용 허락</h3>
   <ol>
     <li>NR Project는 이 조건을 지키는 모든 분에게 NR마디를 무료로 쓸 수 있도록 허락합니다. 따로 신청하거나 등록할 필요가 없습니다.</li>
     <li>개인, 회사, 기관, 단체 누구나 쓸 수 있습니다.</li>
@@ -59,7 +154,7 @@
     <li>이 허락은 글꼴을 <strong>쓸 수 있게</strong> 하는 것이며, 글꼴 파일의 저작권을 넘기는 것이 아닙니다.</li>
   </ol>
 
-  <h2>2. 자주 묻는 경우</h2>
+  <h3>2. 자주 묻는 경우</h3>
   <ul>
     <li><strong>회사·학교에서:</strong> 구성원의 PC에 설치하거나, 내부 서버에 두고 구성원이 내려받게 해도 됩니다. 외부 사람이 내려받을 수 있게 공개하는 것은 안 됩니다.</li>
     <li><strong>외주 작업:</strong> 작업자도 이 글꼴을 무료로 받아 쓸 수 있습니다. 완성된 결과물은 의뢰한 분이 자유롭게 씁니다.</li>
@@ -70,7 +165,7 @@
     <li><strong>나눠 주고 싶을 때:</strong> 파일 대신 이 페이지 주소를 알려 주세요.</li>
   </ul>
 
-  <h2>3. 금지 사항</h2>
+  <h3>3. 금지 사항</h3>
   <ul>
     <li>글꼴 파일을 팔거나, 유료 상품(템플릿, 글꼴 묶음 등)에 끼워 파는 것</li>
     <li>글꼴 파일을 다른 웹사이트, 공유 드라이브, 메신저, 자료실 등에 내려받을 수 있게 올리는 것</li>
@@ -79,30 +174,30 @@
     <li>글꼴 파일 안의 저작권 정보와 사용 조건 정보를 지우거나 바꾸는 것</li>
   </ul>
 
-  <h2>4. 저작권</h2>
+  <h3>4. 저작권</h3>
   <p>NR마디 글꼴 파일과 그 디자인에 대한 저작권은 NR Project에 있습니다. 이 글꼴로 만든 결과물(문서, 이미지, 영상, 상품 등)의 권리는 그것을 만든 분에게 있습니다.</p>
   <p>출처 표시는 하지 않아도 됩니다. 적어 주시면 감사하겠습니다(예: "글꼴: NR마디 by NR Project").</p>
 
-  <h2>5. 보증과 책임</h2>
+  <h3>5. 보증과 책임</h3>
   <ul>
     <li>NR마디는 무료로, 있는 그대로 드립니다. 모든 프로그램과 기기에서 똑같이 보이거나 오류가 없다는 것을 보장하지 않습니다.</li>
-    <li>Windows와 macOS에서 OTF·TTF 글꼴을 쓸 수 있는 일반적인 프로그램을 기준으로 만들었습니다.</li>
+    <li>Windows와 macOS에서 OTF 글꼴을 쓸 수 있는 일반적인 프로그램을 기준으로 만들었습니다.</li>
     <li>오류를 발견하면 문의처로 알려 주세요. 확인한 뒤 다음 버전에 반영하도록 노력합니다.</li>
     <li>법이 허용하는 범위에서, 이 글꼴을 쓰거나 쓰지 못해 생긴 손해에 대해 NR Project는 책임지지 않습니다.</li>
   </ul>
 
-  <h2>6. 조건의 변경과 유료판</h2>
+  <h3>6. 조건의 변경과 유료판</h3>
   <ul>
     <li>이 사용 조건은 바뀔 수 있으며, 바뀌면 이 페이지에 시행일과 함께 알립니다.</li>
     <li>이미 받은 글꼴 파일에는 <strong>받은 당시의 조건</strong>이 계속 적용됩니다.</li>
     <li>나중에 NR마디의 유료판이나 확장판을 내면, 그 판은 따로 알리는 조건을 따릅니다. 이 무료판의 조건은 바뀌지 않습니다.</li>
   </ul>
 
-  <h2>7. 문의</h2>
+  <h3>7. 문의</h3>
   <p>NR Project · <a href="mailto:nrproject2027@gmail.com">nrproject2027@gmail.com</a></p>
 
   <section id="english">
-    <h1 style="margin-top:72px">NR Madi License Terms</h1>
+    <h2 style="margin-top:72px">NR Madi License Terms</h2>
     <p class="lead">Free font NR Madi · Effective December 30, 2026</p>
 
     <div class="note">
@@ -111,7 +206,7 @@
       What you make with the font is yours. However, you may not sell <strong>the font files themselves</strong>, upload them elsewhere for others to download, or modify them into a new font.
     </div>
 
-    <h2>Scope of use</h2>
+    <h3>Scope of use</h3>
     <table>
       <thead><tr><th>Use</th><th>Examples</th><th>Status</th></tr></thead>
       <tbody>
@@ -129,20 +224,21 @@
     </table>
     <p class="small">For uses not listed here, please contact us below.</p>
 
-    <h2>Font information</h2>
+    <h3>Font information</h3>
     <table class="info">
       <tbody>
         <tr><th>Name</th><td>NR Madi (NR마디)</td></tr>
         <tr><th>Designer</th><td>NR Project</td></tr>
         <tr><th>Version</th><td>1.000</td></tr>
-        <tr><th>Weights</th><td>Thin, Regular, Bold</td></tr>
-        <tr><th>Formats</th><td>OTF, TTF</td></tr>
-        <tr><th>Characters</th><td>11,476 (11,172 modern Hangul syllables; 304 Latin letters, numerals, symbols and Hangul jamo)</td></tr>
+        <tr><th>Weights</th><td>Thin 100, Regular 400, Bold 700</td></tr>
+        <tr><th>Formats</th><td>OTF (desktop), WOFF2 and WOFF (web)</td></tr>
+        <tr><th>Characters</th><td>11,475 (11,172 modern Hangul syllables, 133 Latin letters and numerals, 119 symbols, 51 Hangul jamo)</td></tr>
         <tr><th>Price</th><td>Free</td></tr>
+        <tr><th>Download</th><td><a href="NRMadi-1.000.zip" download>NRMadi-1.000.zip</a> (1.7MB)</td></tr>
       </tbody>
     </table>
 
-    <h2>1. Permission to use</h2>
+    <h3>1. Permission to use</h3>
     <ol>
       <li>NR Project permits everyone who follows these terms to use NR Madi free of charge. No application or registration is needed.</li>
       <li>Individuals, companies, institutions and organizations may all use it.</li>
@@ -151,7 +247,7 @@
       <li>This permission lets you <strong>use</strong> the font. It does not transfer the copyright in the font files.</li>
     </ol>
 
-    <h2>2. Common cases</h2>
+    <h3>2. Common cases</h3>
     <ul>
       <li><strong>Companies and schools:</strong> You may install the font on members' computers or keep it on an internal server for members to download. You may not make it available for download to outsiders.</li>
       <li><strong>Contract work:</strong> Contractors can also download and use the font for free. The finished work may be used freely by the client.</li>
@@ -162,7 +258,7 @@
       <li><strong>Sharing with others:</strong> Please share the address of this page instead of the files.</li>
     </ul>
 
-    <h2>3. Prohibited</h2>
+    <h3>3. Prohibited</h3>
     <ul>
       <li>Selling the font files, or bundling them with paid products such as templates or font packs</li>
       <li>Uploading the font files for download to other websites, shared drives, messengers or file archives</li>
@@ -171,31 +267,32 @@
       <li>Removing or changing the copyright and license information in the font files</li>
     </ul>
 
-    <h2>4. Copyright</h2>
+    <h3>4. Copyright</h3>
     <p>The copyright in the NR Madi font files and their design belongs to NR Project. Works made with the font (documents, images, video, products and so on) belong to the people who make them.</p>
     <p>Credit is not required, but appreciated (e.g. "Font: NR Madi by NR Project").</p>
 
-    <h2>5. Warranty and liability</h2>
+    <h3>5. Warranty and liability</h3>
     <ul>
       <li>NR Madi is provided free of charge and as is. We do not guarantee that it looks the same in every program and device or that it is free of errors.</li>
-      <li>It is made for common programs on Windows and macOS that support OTF and TTF fonts.</li>
+      <li>It is made for common programs on Windows and macOS that support OTF fonts.</li>
       <li>If you find an error, please let us know. We will try to fix it in a future version.</li>
       <li>To the extent permitted by law, NR Project is not liable for any damage arising from the use of, or inability to use, the font.</li>
     </ul>
 
-    <h2>6. Changes and paid editions</h2>
+    <h3>6. Changes and paid editions</h3>
     <ul>
       <li>These terms may change. Changes will be announced on this page with an effective date.</li>
       <li>Font files you have already downloaded remain under <strong>the terms in effect when you downloaded them</strong>.</li>
       <li>If a paid or extended edition of NR Madi is released later, it will follow its own terms. The terms of this free edition will not change because of it.</li>
     </ul>
 
-    <h2>7. Contact</h2>
+    <h3>7. Contact</h3>
     <p>NR Project · <a href="mailto:nrproject2027@gmail.com">nrproject2027@gmail.com</a></p>
     <p class="small">If the Korean and English texts differ, the Korean text prevails.</p>
   </section>
 
   <footer><p class="small">© 2026 NR Project · 시행일 2026-12-30</p></footer>
 </main>
+<script src="/fonts/font-page.js"></script>
 </body>
 </html>
